@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4358d0737e12d7944931389bbb75bb37, type: 3}
+  m_Name: IndianDeck
+  m_EditorClassIdentifier: 
+  AllCards:
+  - Name: 1
+    Symbol: 0
+    Image: {fileID: 21300000, guid: c7d4536d03d237d498b893b0f3ba4372, type: 3}
+  - Name: 2
+    Symbol: 0
+    Image: {fileID: 21300000, guid: eda8f633b145d55429c22b79eb1162e7, type: 3}
+  - Name: 3
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 2e882405120366c4c953f5585509ffd4, type: 3}
+  - Name: 4
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 165daed14de445f4e8e572e706a4fcfd, type: 3}
+  - Name: 5
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 3973ba3db28a2174eb1fc19e305bad86, type: 3}
+  - Name: 6
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 431de16ee3c44ae4987e72530b2da48d, type: 3}
+  - Name: 7
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 941878306d6906b42848b89d41c4c363, type: 3}
+  - Name: 8
+    Symbol: 0
+    Image: {fileID: 21300000, guid: f47d754c1c36ef04fafe74f17d6d643f, type: 3}
+  - Name: 9
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 41b2ee37e63765d43bd52c3c8fba9bd1, type: 3}
+  - Name: 10
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 436c6d4d45498a846b5a2f5e6c1802b6, type: 3}
+  - Name: 11
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 3e7d4e5d1055a814a9448187a32cb4c1, type: 3}
+  - Name: 12
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 38c3d51ffe79736429813eaa60ca44b8, type: 3}
+  - Name: 13
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 4d9e0e0bb3270f942b32ccf9fc484d68, type: 3}
+  - Name: 1
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 5a93c9ed66ebe6a45b9b84f073577411, type: 3}
+  - Name: 2
+    Symbol: 1
+    Image: {fileID: 21300000, guid: dcf3ce4b2ecfc6c4ca849bc5880ed0c7, type: 3}
+  - Name: 3
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 88da21755d67c624e9074f339a6c6017, type: 3}
+  - Name: 4
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 662cac42493106f47b0a9e0fc24b76fc, type: 3}
+  - Name: 5
+    Symbol: 1
+    Image: {fileID: 21300000, guid: fe21960c4d43fcd4aa533c5eb8d6f7b2, type: 3}
+  - Name: 6
+    Symbol: 1
+    Image: {fileID: 21300000, guid: dd17c4596da928142958b5ab6f59f3c7, type: 3}
+  - Name: 7
+    Symbol: 1
+    Image: {fileID: 21300000, guid: ee4a6428f43a252409bdd1586b8b21bd, type: 3}
+  - Name: 8
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 7654876769bdeaf41a847c225dfd4d44, type: 3}
+  - Name: 9
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 8e658ea55e7537c4c9922fa9b116bdac, type: 3}
+  - Name: 10
+    Symbol: 1
+    Image: {fileID: 21300000, guid: cca0ad9a64e2f1b48bcbe1b23085ea00, type: 3}
+  - Name: 11
+    Symbol: 1
+    Image: {fileID: 21300000, guid: e5fd57049d9ed5b47af7627af204dea3, type: 3}
+  - Name: 12
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 97440c74bf793c844b12a05b707716b5, type: 3}
+  - Name: 13
+    Symbol: 1
+    Image: {fileID: 21300000, guid: 051873041f07f0b4ca49085a6e7f7472, type: 3}
+  - Name: 1
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 3677e3bed169ca140a28738d29966f12, type: 3}
+  - Name: 2
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 88ca2edb572fe1f44ab6aeb6780b5d84, type: 3}
+  - Name: 3
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 727bd7b7d58d94a4faafbd582b5ffb5a, type: 3}
+  - Name: 4
+    Symbol: 2
+    Image: {fileID: 21300000, guid: b0fb5d405c02044408c0e7871ea30ceb, type: 3}
+  - Name: 5
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 4e9aa8cc2e8dd304b845b100cfa2697b, type: 3}
+  - Name: 6
+    Symbol: 2
+    Image: {fileID: 21300000, guid: d0465a0d587b5904eab6734b003416b2, type: 3}
+  - Name: 7
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 086c55221b0909544b16b14009cadba0, type: 3}
+  - Name: 8
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 6e6be3d1a26821e43b128a0e5a669aca, type: 3}
+  - Name: 9
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 7c2f750891c4a7d4a8e3f7c12bf61ed6, type: 3}
+  - Name: 10
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 6b25b645b030ed147ac1352a6f891fef, type: 3}
+  - Name: 11
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 4d3ae8017237b1d46949559bfebf5474, type: 3}
+  - Name: 12
+    Symbol: 2
+    Image: {fileID: 21300000, guid: 0204a965b18cb3148aa5614e912c1fa9, type: 3}
+  - Name: 13
+    Symbol: 2
+    Image: {fileID: 21300000, guid: c6d196dc4a8da5c418f944de96368336, type: 3}
+  - Name: 1
+    Symbol: 3
+    Image: {fileID: 21300000, guid: c7da6a44b9dcfad45957a8159b4044ca, type: 3}
+  - Name: 2
+    Symbol: 3
+    Image: {fileID: 21300000, guid: a31364edbd5951f48b24e550b45b40cf, type: 3}
+  - Name: 3
+    Symbol: 3
+    Image: {fileID: 21300000, guid: e25c9f88a249e25408077c439e8bc54b, type: 3}
+  - Name: 4
+    Symbol: 3
+    Image: {fileID: 21300000, guid: b79cb49f391749644b441f6d229498c0, type: 3}
+  - Name: 5
+    Symbol: 3
+    Image: {fileID: 21300000, guid: d5feebc0c82448d49aaccddf342f2189, type: 3}
+  - Name: 6
+    Symbol: 3
+    Image: {fileID: 21300000, guid: 1f87583668cdfd447863f3da608c4d09, type: 3}
+  - Name: 7
+    Symbol: 3
+    Image: {fileID: 21300000, guid: cb5d4690859bb3b4e94ba2077f0cec6e, type: 3}
+  - Name: 8
+    Symbol: 3
+    Image: {fileID: 21300000, guid: 2ac4fa9b4723ea946a7065fcb5bcadcd, type: 3}
+  - Name: 9
+    Symbol: 3
+    Image: {fileID: 21300000, guid: ac3a7a0b9876afc43a31410b28beb1a2, type: 3}
+  - Name: 10
+    Symbol: 3
+    Image: {fileID: 21300000, guid: fae93170febacea458aeec96eeadbad7, type: 3}
+  - Name: 11
+    Symbol: 3
+    Image: {fileID: 21300000, guid: 1e380cd14ae99f246b75165d0b234e60, type: 3}
+  - Name: 12
+    Symbol: 3
+    Image: {fileID: 21300000, guid: 3686918f05614704288e3fcade9684a7, type: 3}
+  - Name: 13
+    Symbol: 3
+    Image: {fileID: 21300000, guid: ec912f7568d31d442b98defc60fb8fe5, type: 3}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4358d0737e12d7944931389bbb75bb37, type: 3}
+  m_Name: testDeck
+  m_EditorClassIdentifier: 
+  AllCards:
+  - Name: 1
+    Symbol: 0
+    Image: {fileID: 21300000, guid: c7d4536d03d237d498b893b0f3ba4372, type: 3}
+  - Name: 2
+    Symbol: 0
+    Image: {fileID: 21300000, guid: eda8f633b145d55429c22b79eb1162e7, type: 3}
+  - Name: 3
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 2e882405120366c4c953f5585509ffd4, type: 3}
+  - Name: 4
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 165daed14de445f4e8e572e706a4fcfd, type: 3}
+  - Name: 5
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 3973ba3db28a2174eb1fc19e305bad86, type: 3}
+  - Name: 6
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 431de16ee3c44ae4987e72530b2da48d, type: 3}
+  - Name: 7
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 941878306d6906b42848b89d41c4c363, type: 3}
+  - Name: 8
+    Symbol: 0
+    Image: {fileID: 21300000, guid: f47d754c1c36ef04fafe74f17d6d643f, type: 3}
+  - Name: 9
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 41b2ee37e63765d43bd52c3c8fba9bd1, type: 3}
+  - Name: 10
+    Symbol: 0
+    Image: {fileID: 21300000, guid: 436c6d4d45498a846b5a2f5e6c1802b6, type: 3}
